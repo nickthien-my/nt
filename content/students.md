@@ -4,7 +4,7 @@ description: Study materials, class channels, and contact details.
 permalink: /students
 ---
 > [!Resources]+ 
-> - 🌐 **Library:** [Here!](https://library.lighthouseproject.my/))
+> - 🌐 **Library:** [Here!](https://library.lighthouseproject.my/)
 
 
 
